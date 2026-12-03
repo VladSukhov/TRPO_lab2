@@ -53,3 +53,20 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+    
+def power(base, exponent):
+    """
+    Возведение в степень.
+    
+    Args:
+        base: Основание
+        exponent: Показатель степени
+    
+    Returns:
+        base в степени exponent
+    
+    Example:
+        >>> power(2, 3)
+        8
+    """
+    return base ** exponent
