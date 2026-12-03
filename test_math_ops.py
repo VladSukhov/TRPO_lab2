@@ -1,4 +1,5 @@
 from math_ops import add, multiply, divide
+from math_ops import power
 
 def test_add():
     assert add(2, 3) == 5
@@ -15,3 +16,6 @@ def test_divide_by_zero():
         assert False
     except ValueError:
         pass
+        
+def test_power():
+    assert power(2, 3) == 8
